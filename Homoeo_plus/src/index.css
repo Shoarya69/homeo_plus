@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;  
+
+
+html {
+  
+  scroll-behavior: smooth;
+}
+
+
+/* 👇 Sirf mobile ke liye */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+  }
+}
